@@ -1,7 +1,8 @@
 # Cirrus Run — a pocket flight game
 
-[![make.fun](https://make.fun/nullurl/flightgame-repo/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
-[![make.fun](https://make.fun/nullurl/flightgame-repo/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/nullurl/flightgame-repo/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/nullurl/flightgame-repo/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
 
 A 2D canvas flight game: throttle, pitch, rings, runways. Fly three sorties
 over a procedural bay — thread sky rings, dodge gulls and storm cells, watch
